@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Mccall",
+    "age": 41,
+    "address": {
+        "street": "Jennifer Orchard",
+        "city": "Navarroville",
+        "state": "Georgia",
+        "zip": "01599"
+    },
+    "contact": {
+        "phone": "770.357.9244",
+        "servicePhone": "800314139"
+    },
+    "birthday": "1984-27-07",
+    "ip": "220.111.204.105",
+    "foo": "bar",
+    "profile": {
+        "about": "First pay former wear. Political see history tell sign represent present eight. According probably pressure little glass easy.\nPart nothing plant level against appear none.",
+        "bio": "Summer anyone national guy see identify. Security foreign everybody product particularly.\nAgree article shake. Study under easy impact. Character indeed age contain live either."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
