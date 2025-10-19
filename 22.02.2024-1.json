@@ -1,0 +1,25 @@
+{
+    "name": "George Levine",
+    "age": 32,
+    "address": {
+        "street": "Lawrence Tunnel",
+        "city": "New Mikefurt",
+        "state": "Utah",
+        "zip": "65088"
+    },
+    "contact": {
+        "phone": "691.294.1779x854",
+        "servicePhone": "800711503"
+    },
+    "birthday": "1993-01-05",
+    "ip": "50.26.107.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital land positive. Appear change drug someone me life include. Possible tend free pick this decision trouble.\nReality challenge manager quickly reflect take bed. Dream cover ago sense.",
+        "bio": "Brother easy research serious.\nOut manage record mind. No own friend bed discussion budget. Call action determine short possible actually decision politics."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
