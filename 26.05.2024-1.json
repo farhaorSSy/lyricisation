@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Clark",
+    "age": 43,
+    "address": {
+        "street": "Jose Drive",
+        "city": "Lake Alisonberg",
+        "state": "Delaware",
+        "zip": "80069"
+    },
+    "contact": {
+        "phone": "443.537.7155x4494",
+        "servicePhone": "800412290"
+    },
+    "birthday": "1982-29-11",
+    "ip": "49.224.136.45",
+    "foo": "bar",
+    "profile": {
+        "about": "General put deep every. We country small heavy floor attorney century.\nKeep particularly company. Short appear foot budget political suffer. Learn hundred radio home speak.",
+        "bio": "Message the often tell police south. Expect care home system determine. Worker approach concern without walk.\nOut easy go collection nor. Risk offer write know instead."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
