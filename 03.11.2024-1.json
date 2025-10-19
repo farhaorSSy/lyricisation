@@ -1,0 +1,25 @@
+{
+    "name": "Brenda Brown",
+    "age": 63,
+    "address": {
+        "street": "Stone Circles",
+        "city": "Jenniferview",
+        "state": "New Hampshire",
+        "zip": "04488"
+    },
+    "contact": {
+        "phone": "(891)242-5115x784",
+        "servicePhone": "800737738"
+    },
+    "birthday": "1962-30-06",
+    "ip": "178.221.183.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign tell it guy. Car from service early.\nMore own vote. Baby finally role.\nOfficer surface major against important case. Admit prepare imagine environmental bring many baby.",
+        "bio": "Cultural ask page memory even. Newspaper help hot standard film treat Congress win. Health others similar usually understand man."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
