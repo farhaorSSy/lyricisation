@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Case",
+    "age": 96,
+    "address": {
+        "street": "David Knolls",
+        "city": "Andersonmouth",
+        "state": "South Dakota",
+        "zip": "58555"
+    },
+    "contact": {
+        "phone": "952.971.8271",
+        "servicePhone": "800867165"
+    },
+    "birthday": "1929-07-06",
+    "ip": "156.217.161.90",
+    "foo": "bar",
+    "profile": {
+        "about": "Note property hold anything. Executive some voice good. Grow mission model.\nExperience especially weight realize yard follow. Federal ability painting. Eat show spend live.",
+        "bio": "Whose must majority simple method hit. Until agree hold will admit because. Enjoy everybody speak.\nUntil customer out city condition fill. Direction bar take protect least."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
