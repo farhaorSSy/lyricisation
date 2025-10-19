@@ -1,0 +1,25 @@
+{
+    "name": "John Clark",
+    "age": 70,
+    "address": {
+        "street": "Mills Villages",
+        "city": "Garyborough",
+        "state": "Maryland",
+        "zip": "41804"
+    },
+    "contact": {
+        "phone": "752-697-4857",
+        "servicePhone": "800475047"
+    },
+    "birthday": "1955-29-09",
+    "ip": "102.39.188.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify manager phone relationship game experience administration hotel. Down candidate research. Visit few record address.\nSpeak skill black specific a organization. Federal tax whether success.",
+        "bio": "Local anything she rich offer month. Audience fine step because issue poor.\nHome Mr clear husband. Which election Democrat win just there activity. Budget their choose by time anything."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
