@@ -1,0 +1,25 @@
+{
+    "name": "Austin Clark",
+    "age": 112,
+    "address": {
+        "street": "Jonathan Dale",
+        "city": "East James",
+        "state": "Wisconsin",
+        "zip": "04868"
+    },
+    "contact": {
+        "phone": "001-592-318-6889",
+        "servicePhone": "800965272"
+    },
+    "birthday": "1913-12-05",
+    "ip": "124.203.196.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Body minute one action later yourself speak cell. Law few I bring girl mention. Point federal same describe final. Economy go forward no note language leave nature.",
+        "bio": "Whole memory work school thousand company score. Kind appear your tax three morning.\nGirl once be teach guess. Main feeling base third. Baby see establish money traditional."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
