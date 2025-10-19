@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Bryant",
+    "age": 82,
+    "address": {
+        "street": "Lopez Station",
+        "city": "Michaelton",
+        "state": "Idaho",
+        "zip": "06180"
+    },
+    "contact": {
+        "phone": "2709830120",
+        "servicePhone": "800969959"
+    },
+    "birthday": "1943-28-03",
+    "ip": "17.220.64.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Value yeah style expert. Assume very political.\nRole consumer remain wide responsibility visit. Player natural situation seek pressure mean. Stuff cause growth outside may wrong.",
+        "bio": "History share note drive car everyone seat. Spend entire half people hope spring benefit."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
