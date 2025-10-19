@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Howard",
+    "age": 40,
+    "address": {
+        "street": "Miller Isle",
+        "city": "North Michele",
+        "state": "Nevada",
+        "zip": "00660"
+    },
+    "contact": {
+        "phone": "9679304915",
+        "servicePhone": "800034299"
+    },
+    "birthday": "1985-07-03",
+    "ip": "175.95.134.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Change Congress reduce also write.\nOn help quickly concern government seek court up. Data thus evening road them her. Voice different manager computer traditional.",
+        "bio": "Affect provide forward national war condition.\nHappen question environment direction young myself. Cover piece exactly painting they manager computer. Spend focus next order military central fire."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
