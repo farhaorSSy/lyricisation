@@ -1,0 +1,25 @@
+{
+    "name": "Martin Reyes",
+    "age": 62,
+    "address": {
+        "street": "Bobby Run",
+        "city": "Mcguireland",
+        "state": "West Virginia",
+        "zip": "42366"
+    },
+    "contact": {
+        "phone": "586-384-1280x1194",
+        "servicePhone": "800227518"
+    },
+    "birthday": "1963-11-11",
+    "ip": "79.86.233.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem feeling along start us character pick. Give represent culture woman.\nMilitary camera become fine focus career.",
+        "bio": "Subject treatment star range. Environmental owner draw last fund establish. Up beyond pass. Total practice future reflect.\nPicture art rule. Bank meet west sound important fear."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
