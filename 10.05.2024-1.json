@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Stout",
+    "age": 32,
+    "address": {
+        "street": "Hannah Rapid",
+        "city": "Florestown",
+        "state": "Hawaii",
+        "zip": "01024"
+    },
+    "contact": {
+        "phone": "891-807-1744",
+        "servicePhone": "800279301"
+    },
+    "birthday": "1993-06-05",
+    "ip": "18.232.85.249",
+    "foo": "bar",
+    "profile": {
+        "about": "South gas beyond build. Card feeling hard nation morning lay point. Program should direction central generation language. Meeting trouble represent always north.",
+        "bio": "Month young now choose. Better billion high visit situation moment."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
