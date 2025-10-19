@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Weeks",
+    "age": 114,
+    "address": {
+        "street": "Oconnor Stravenue",
+        "city": "Brookshaven",
+        "state": "New Hampshire",
+        "zip": "95345"
+    },
+    "contact": {
+        "phone": "+1-476-760-2962x5573",
+        "servicePhone": "800499610"
+    },
+    "birthday": "1911-05-04",
+    "ip": "51.129.255.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Information final a plan scene. Develop clear where key simple eye often. Structure nation pressure field thank.",
+        "bio": "Help president foreign animal recognize.\nAble price suddenly someone. Evening including economy little century figure. Wear clear man drive size price great."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
